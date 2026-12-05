@@ -12,6 +12,7 @@ def main():
     parser.add_argument(
         "provider",
         choices=[
+            "apidly",
             "aws",
             "azure",
             "cloudrift",
@@ -40,7 +41,11 @@ def main():
     args = parser.parse_args()
     configure_logging()
 
-    if args.provider == "aws":
+    if args.provider == "apidly":
+        from gpuhunt.providers.apidly import ApidlyProvider
+
+        provider = ApidlyProvider.from_env()
+    elif args.provider == "aws":
         from gpuhunt.providers.aws import AWSProvider
 
         provider = AWSProvider(os.getenv("AWS_CACHE_PATH"))

@@ -63,6 +63,7 @@ Its public plan locations can omit available VDM plans.
 
 ## Supported providers
 
+* Apidly
 * AWS
 * Azure
 * CloudRift

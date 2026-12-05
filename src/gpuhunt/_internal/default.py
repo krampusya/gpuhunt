@@ -14,6 +14,7 @@ logger = logging.getLogger(__name__)
 
 # Every provider in `ONLINE_PROVIDERS` must be listed here to be queried by `default_catalog`.
 ONLINE_PROVIDER_MODULES = [
+    ("gpuhunt.providers.apidly", "ApidlyProvider"),
     ("gpuhunt.providers.crusoe", "CrusoeProvider"),
     ("gpuhunt.providers.daytona", "DaytonaProvider"),
     ("gpuhunt.providers.digitalocean", "DigitalOceanProvider"),

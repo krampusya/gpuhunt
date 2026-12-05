@@ -34,6 +34,7 @@ OFFLINE_PROVIDERS = [
     "cloudrift",
 ]
 ONLINE_PROVIDERS = [
+    "apidly",
     "crusoe",
     "daytona",
     "digitalocean",
